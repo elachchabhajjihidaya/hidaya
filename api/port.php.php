@@ -25,8 +25,8 @@ $profile = [
         "I love building modern, responsive web applications and I'm always eager to learn new technologies. I'm currently looking for internship and freelance opportunities, so feel free to reach out!",
     ],
     'links'    => [
-        'LinkedIn' => '#',   // put your LinkedIn URL
-        'GitHub'   => '#',   // put your GitHub URL
+        'LinkedIn' => 'https://www.linkedin.com/in/hidaya-el-achchab-hadji-28ab413a3',
+        'GitHub'   => 'https://github.com/elachchabhajjihidaya',
     ],
 ];
 
